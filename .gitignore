@@ -1,0 +1,18 @@
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# Processed outputs are derivable from raw — we don't strictly need them
+# in git, but committing them makes the latest snapshot easy to inspect.
+# Uncomment the next line if you decide otherwise.
+# data/processed/
+
+# Raw responses ARE committed — they're the ground truth for reproducibility.
+# Do NOT add data/raw/ here.
